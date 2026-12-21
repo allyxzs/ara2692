@@ -1,0 +1,24 @@
+# Local-first ARA 2692 · Earth Cartographer
+# Nothing here should ever be required to run the page.
+
+# Dependencies (none required, but keep the tree clean)
+node_modules/
+
+# Local exports and field data
+*.local.json
+horizon-profile*.csv
+bearing-log*.csv
+map-notes-export*.json
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
